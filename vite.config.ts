@@ -1,8 +1,8 @@
-import { defineConfig } from "vite-plus";
+import { defineConfig } from 'vite-plus'
 
 export default defineConfig({
   staged: {
-    "*": "vp check --fix",
+    '*': 'vp check --fix',
   },
   pack: {
     dts: {
@@ -11,10 +11,15 @@ export default defineConfig({
     exports: true,
   },
   lint: {
+    ignorePatterns: ['dist/**', 'draft/**'],
     options: {
       typeAware: true,
       typeCheck: true,
     },
   },
-  fmt: {},
-});
+  fmt: {
+    ignorePatterns: ['reference/**', 'draft/**'],
+    semi: false,
+    singleQuote: true,
+  },
+})

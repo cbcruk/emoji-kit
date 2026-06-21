@@ -1,7 +1,15 @@
 {
   "name": "emoji-kit",
-  "version": "0.0.0",
-  "description": "A starter for creating a TypeScript package.",
+  "version": "0.1.0",
+  "description": "이모지/grapheme 를 깨뜨리지 않는 isomorphic 문자열 연산 (브라우저 + Node)",
+  "keywords": [
+    "emoji",
+    "grapheme",
+    "intl-segmenter",
+    "isomorphic",
+    "surrogate-pair",
+    "unicode"
+  ],
   "homepage": "https://github.com/author/library#readme",
   "bugs": {
     "url": "https://github.com/author/library/issues"
